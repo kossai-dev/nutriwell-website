@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Album | Kossai Boumediene Merouene</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Kossai BM</a>
+      <div class="nav-links">
+        <a href="index.html" data-page="index.html">About</a>
+        <a href="location.html" data-page="location.html">Location</a>
+        <a href="album.html" data-page="album.html">Album</a>
+        <a href="school.html" data-page="school.html">School</a>
+        <a href="contact.html" data-page="contact.html">Contact</a>
+        <button class="theme-toggle" id="themeToggle" type="button">Light Mode</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="page-hero glass-panel reveal">
+      <p class="eyebrow">Gallery</p>
+      <h1>My Album</h1>
+      <p>Moments, memories, and future photos.</p>
+    </section>
+
+    <section class="gallery-grid">
+      <article class="glass-card gallery-card reveal">
+        <div class="media-tile"><span>⚽</span></div>
+        <h2>Football Moment</h2>
+        <p>A future place for my football memories.</p>
+        <button class="btn btn-primary view-media-btn" type="button" data-index="0">View</button>
+      </article>
+      <article class="glass-card gallery-card reveal">
+        <div class="media-tile"><span>🍳</span></div>
+        <h2>Cooking Moment</h2>
+        <p>A future place for my cooking photos.</p>
+        <button class="btn btn-primary view-media-btn" type="button" data-index="1">View</button>
+      </article>
+      <article class="glass-card gallery-card reveal">
+        <div class="media-tile"><span>👨‍👩‍👧‍👦</span></div>
+        <h2>Family Memory</h2>
+        <p>A future place for family moments.</p>
+        <button class="btn btn-primary view-media-btn" type="button" data-index="2">View</button>
+      </article>
+      <article class="glass-card gallery-card reveal">
+        <div class="media-tile"><span>🏫</span></div>
+        <h2>School Memory</h2>
+        <p>A future place for school memories.</p>
+        <button class="btn btn-primary view-media-btn" type="button" data-index="3">View</button>
+      </article>
+      <article class="glass-card gallery-card reveal">
+        <div class="media-tile"><span>🌍</span></div>
+        <h2>Travel Memory</h2>
+        <p>A future place for travel memories.</p>
+        <button class="btn btn-primary view-media-btn" type="button" data-index="4">View</button>
+      </article>
+      <article class="glass-card gallery-card reveal">
+        <div class="media-tile"><span>⭐</span></div>
+        <h2>Personal Achievement</h2>
+        <p>A future place for personal achievements.</p>
+        <button class="btn btn-primary view-media-btn" type="button" data-index="5">View</button>
+      </article>
+      <article class="glass-card gallery-card reveal">
+        <div class="media-tile"><span>🤝</span></div>
+        <h2>Friends Moment</h2>
+        <p>A future place for friendship moments.</p>
+        <button class="btn btn-primary view-media-btn" type="button" data-index="6">View</button>
+      </article>
+      <article class="glass-card gallery-card reveal">
+        <div class="media-tile"><span>📸</span></div>
+        <h2>Future Photo</h2>
+        <p>A future place for new photos.</p>
+        <button class="btn btn-primary view-media-btn" type="button" data-index="7">View</button>
+      </article>
+    </section>
+
+    <section class="section reveal">
+      <h2 class="section-title">My Video</h2>
+      <div class="glass-card video-card">
+        <div class="video-placeholder">
+          <span class="play-icon">▶</span>
+          <p>Video will be added soon</p>
+        </div>
+        <!--
+        <video controls>
+          <source src="videos/my-video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Kossai Boumediene Merouene. All rights reserved.</p>
+  </footer>
+
+  <div class="lightbox-overlay" id="mediaLightbox" aria-hidden="true">
+    <div class="lightbox-box" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <div class="lightbox-media" id="lightboxMedia">⚽</div>
+      <div class="lightbox-content">
+        <h2 id="lightboxTitle">Football Moment</h2>
+        <p id="lightboxCaption">A future place for my football memories.</p>
+        <div class="lightbox-actions">
+          <button class="viewer-btn" id="lightboxPrev" type="button">Previous</button>
+          <button class="viewer-btn viewer-close" id="lightboxClose" type="button">Close</button>
+          <button class="viewer-btn" id="lightboxNext" type="button">Next</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

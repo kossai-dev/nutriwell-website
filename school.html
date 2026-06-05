@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My School | Kossai Boumediene Merouene</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Kossai BM</a>
+      <div class="nav-links">
+        <a href="index.html" data-page="index.html">About</a>
+        <a href="location.html" data-page="location.html">Location</a>
+        <a href="album.html" data-page="album.html">Album</a>
+        <a href="school.html" data-page="school.html">School</a>
+        <a href="contact.html" data-page="contact.html">Contact</a>
+        <button class="theme-toggle" id="themeToggle" type="button">Light Mode</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="page-hero glass-panel reveal">
+      <p class="eyebrow">School Browser</p>
+      <h1>Achbal El Mustakbal</h1>
+      <p>School structure and class overview</p>
+    </section>
+
+    <section class="school-browser reveal">
+      <div class="school-toolbar glass-card">
+        <p class="breadcrumb" id="schoolBreadcrumb">Achbal El Mustakbal</p>
+        <button class="back-btn" id="schoolBack" type="button" hidden>Back</button>
+      </div>
+      <div class="school-grid" id="schoolGrid"></div>
+      <ul class="student-list" id="studentList"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Kossai Boumediene Merouene. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
